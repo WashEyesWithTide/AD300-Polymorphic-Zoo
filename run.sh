@@ -1,3 +1,3 @@
 mkdir bin
-javac ./src/*.java -d ./bin/
-java -cp ./bin src/Main.java
+javac ./zoo/*.java -d ./bin/
+java -cp ./bin ./zoo/ZooDemo.java
