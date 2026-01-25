@@ -1,1 +1,4 @@
-# AD300-TemplateRepository
+To run the project: 
+```
+./run.sh
+```
