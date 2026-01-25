@@ -1,7 +1,7 @@
 package zoo;
 
 public abstract class Animal {
-    private String name;
+    protected String name;
     private int age;
 
     public Animal(String name, int age) {
